@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>f41ed618-d662-4d79-9fdd-54641e388805</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.13">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DiscoverEgypt.Application\DiscoverEgypt.Application.csproj" />
+    <ProjectReference Include="..\DiscoverEgypt.Domain\DiscoverEgypt.Domain.csproj" />
+    <ProjectReference Include="..\DiscoverEgypt.Persistence\DiscoverEgypt.Persistence.csproj" />
+    <ProjectReference Include="..\DiscoverEgypt.Infrastructure\DiscoverEgypt.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
